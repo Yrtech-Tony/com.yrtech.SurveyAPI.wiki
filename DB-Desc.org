@@ -1,0 +1,12 @@
+* Tenant
+1. TenantId INT 自增ID
+1. TenantCode NVARCHAR（1000）租户的代码
+1. TenantName NVARCHAR（1000） 租户名称
+1. Email NVARCHAR（1000）租户的邮箱 暂时使用不上
+1. TelNO NVARCHAR（100）租户的电话 暂时使用不上
+
+* FileAndputre
+1. dfdfd:dfsdf
+1. sdfdsfd:dfsdf
+1. sfdsfds:dfd
+* Inspection
